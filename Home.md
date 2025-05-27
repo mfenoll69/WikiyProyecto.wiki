@@ -2,7 +2,7 @@
 
 ## En esta página pretendemos ofrecer una guía rápida y sencilla para utilizar los aprendido en este curso de Git vs GitHub.
 
-*  ### Introducción (Introducción)
+*  ### [Introducción](https://github.com/mfenoll69/WikiyProyecto/wiki/Introducci%C3%B3n#introducci%C3%B3n)
 
 *  ### [Primeros Pasos](https://github.com/mfenoll69/WikiyProyecto/wiki/Primeros-Pasos#primeros-pasos)
 
