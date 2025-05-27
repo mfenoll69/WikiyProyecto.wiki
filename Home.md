@@ -6,5 +6,6 @@
 
 *  ### [Primeros Pasos](https://github.com/mfenoll69/WikiyProyecto/wiki/Primeros-Pasos#primeros-pasos)
 
-*  ### xxxx
+*  ### Práctica
+
 
