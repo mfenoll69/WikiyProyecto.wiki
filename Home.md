@@ -8,6 +8,3 @@
 
 *  ### xxxx
 
-Segundos Pasos
-
-[Segundos Pasos](Primeros Pasos)
